@@ -67,7 +67,7 @@ function Home2() {
             <ul className="home-about-social-links">
               <li className="social-icons">
                 <a
-                  href="https://github.com/cs-abhishek"
+                  href="https://github.com/Bablukumarcs"
                   target="_blank"
                   rel="noreferrer"
                   className="icon-colour  home-social-icons"
@@ -87,7 +87,7 @@ function Home2() {
               </li>
               <li className="social-icons">
                 <a
-                  href="https://www.linkedin.com/in/csabhii/"
+                  href="https://www.linkedin.com/in/bablu-kumar-92b105331/"
                   target="_blank"
                   rel="noreferrer"
                   className="icon-colour  home-social-icons"
@@ -97,7 +97,7 @@ function Home2() {
               </li>
               <li className="social-icons">
                 <a
-                  href="https://www.instagram.com/cs.abhii"
+                  href="https://www.instagram.com/bablusingh.kushwaha?igsh=bTFzZHlzNmtlOHV3"
                   target="_blank"
                   rel="noreferrer"
                   className="icon-colour home-social-icons"

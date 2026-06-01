@@ -1,6 +1,6 @@
 <h2 align="center">
   Portfolio Website - v2.0<br/>
-  <a href="https://Abhishek.vercel.app/" target="_blank">Abhishek.tech</a>
+  <a href="https://Bablu.vercel.app/" target="_blank">Bablu.tech</a>
 </h2>
 <!-- <div align="center">
   <img alt="Demo" src="./Images/readme-img1.png" />
@@ -20,9 +20,9 @@
 
 <h3 align="center">
     🔹
-    <a href=("https://github.com/cs-abhishek/Portfolio.git")>Report Bug</a> &nbsp; &nbsp;
+    <a href=("https://github.com/Bablukumarcs/Portfolio.git")>Report Bug</a> &nbsp; &nbsp;
     🔹
-    <a href="https://github.com/cs-abhishek/Portfolio.git">Request Feature</a>
+    <a href="https://github.com/Bablukumarcs/Portfolio.git">Request Feature</a>
 </h3>
 
 ## TL;DR
@@ -31,7 +31,7 @@ You can fork this repo to modify and make changes of your own. Please give me pr
 
 ## Built With
 
-My personal portfolio <a [href="(https://portfolio-ucgk.vercel.app/)" target="_blank">Abhishek.tech</a> which features some of my github projects as well as my resume and technical skills.<br/>
+My personal portfolio <a [href="(https://portfolio-ucgk.vercel.app/)" target="_blank">Bablu.tech</a> which features some of my github projects as well as my resume and technical skills.<br/>
 
 This project was built using these technologies.
 

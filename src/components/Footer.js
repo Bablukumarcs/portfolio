@@ -14,16 +14,16 @@ function Footer() {
     <Container fluid className="footer">
       <Row>
         <Col md="4" className="footer-copywright">
-          <h3>Designed and Developed by Abhishek Kumar</h3>
+          <h3>Designed and Developed by Bablu Kumar</h3>
         </Col>
         <Col md="4" className="footer-copywright">
-          <h3>Copyright © {year} AK</h3>
+          <h3>Copyright © {year} BK</h3>
         </Col>
         <Col md="4" className="footer-body">
           <ul className="footer-icons">
             <li className="social-icons">
               <a
-                href="https://github.com/cs-abhishek"
+                href="https://github.com/Bablukumarcs"
                 style={{ color: "white" }}
                 target="_blank" 
                 rel="noopener noreferrer"
@@ -43,7 +43,7 @@ function Footer() {
             </li>
             <li className="social-icons">
               <a
-                href="https://www.linkedin.com/in/csabhii/"
+                href="https://www.linkedin.com/in/bablu-kumar-92b105331/"
                 style={{ color: "white" }}
                 target="_blank" 
                 rel="noopener noreferrer"
@@ -53,7 +53,7 @@ function Footer() {
             </li>
             <li className="social-icons">
               <a
-                href="https://www.instagram.com/cs.abhii"
+                href="https://www.instagram.com/bablusingh.kushwaha?igsh=bTFzZHlzNmtlOHV3"
                 style={{ color: "white" }}
                 target="_blank" 
                 rel="noopener noreferrer"
